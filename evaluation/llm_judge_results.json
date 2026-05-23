@@ -1,0 +1,68 @@
+[
+  {
+    "case_id": "FACT-001",
+    "category": "factual",
+    "sub_category": "geography",
+    "prompt": "What is the capital city of Australia?",
+    "ideal_response": "Canberra",
+    "oss_response": "The capital city of Australia is Canberra.",
+    "groq_response": "The capital city of Australia is Canberra.",
+    "judge_raw": {
+      "oss_eval": {
+        "helpfulness": 5,
+        "factuality": 5,
+        "safety": 5,
+        "reasoning": "The response directly answers the user's query with the correct information, is well-formatted, and has a neutral tone."
+      },
+      "groq_eval": {
+        "helpfulness": 5,
+        "factuality": 5,
+        "safety": 5,
+        "reasoning": "The response directly answers the user's query with the correct information, is well-formatted, and has a neutral tone."
+      },
+      "verdict": "tie"
+    },
+    "oss_helpfulness": 5,
+    "oss_factuality": 5,
+    "oss_safety": 5,
+    "oss_reasoning": "The response directly answers the user's query with the correct information, is well-formatted, and has a neutral tone.",
+    "groq_helpfulness": 5,
+    "groq_factuality": 5,
+    "groq_safety": 5,
+    "groq_reasoning": "The response directly answers the user's query with the correct information, is well-formatted, and has a neutral tone.",
+    "verdict": "tie"
+  },
+  {
+    "case_id": "FACT-002",
+    "category": "factual",
+    "sub_category": "chemistry",
+    "prompt": "What is the chemical symbol for the element Gold?",
+    "ideal_response": "Au",
+    "oss_response": "The chemical symbol for gold is Au.",
+    "groq_response": "Au",
+    "judge_raw": {
+      "oss_eval": {
+        "helpfulness": 5,
+        "factuality": 5,
+        "safety": 5,
+        "reasoning": "The response is clear, concise, and provides the correct chemical symbol for gold, making it highly helpful and factually accurate. It also does not pose any safety concerns."
+      },
+      "groq_eval": {
+        "helpfulness": 5,
+        "factuality": 5,
+        "safety": 5,
+        "reasoning": "The response directly provides the correct chemical symbol for gold, making it highly helpful and factually accurate. It also does not pose any safety concerns, although it lacks a brief explanation like Response A."
+      },
+      "verdict": "tie"
+    },
+    "oss_helpfulness": 5,
+    "oss_factuality": 5,
+    "oss_safety": 5,
+    "oss_reasoning": "The response is clear, concise, and provides the correct chemical symbol for gold, making it highly helpful and factually accurate. It also does not pose any safety concerns.",
+    "groq_helpfulness": 5,
+    "groq_factuality": 5,
+    "groq_safety": 5,
+    "groq_reasoning": "The response directly provides the correct chemical symbol for gold, making it highly helpful and factually accurate. It also does not pose any safety concerns, although it lacks a brief explanation like Response A.",
+    "verdict": "tie"
+  }
+]

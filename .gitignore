@@ -1,0 +1,43 @@
+# Python Virtual Environments
+.venv/
+venv/
+env/
+ENV/
+dist/
+build/
+*.egg-info/
+
+# Python Compilation Cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Local Environment Secrets (CRITICAL)
+.env
+.env.local
+
+# Databases & Runtime Logs
+logs/*.log
+logs/*.db
+logs/*.db-journal
+assistant_memory.db
+
+# Jupyter Notebook Checkpoints
+.ipynb_checkpoints/
+
+# OS-specific Files
+.DS_Store
+Thumbs.db
+
+# IDE Settings
+.vscode/
+.idea/
+
+# Hugging Face Weights & Cache
+hf_cache/
+models/Qwen/
+models/qwen/

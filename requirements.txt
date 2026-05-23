@@ -1,0 +1,32 @@
+# =============================================================================
+# AI Assistant Comparison Project - Production Requirements
+# Python 3.10+ recommended | Last updated: 2026-05
+# =============================================================================
+
+# ── Web UI ──
+streamlit==1.35.0
+
+# ── Hugging Face Ecosystem ──
+transformers==4.41.2
+tokenizers==0.19.1
+sentencepiece==0.2.0
+accelerate==0.30.0
+
+# ── PyTorch (CPU Inference) ──
+torch==2.3.0
+
+# ── Groq SDK ──
+groq==0.9.0
+
+# ── Environment & Logging ──
+python-dotenv==1.0.1
+loguru==0.7.2
+
+# ── Data & Visualizations ──
+pandas==2.2.2
+matplotlib==3.9.0
+seaborn==0.13.2
+
+# ── Testing & Evaluation ──
+pytest==9.0.3
+deepeval==0.21.73
